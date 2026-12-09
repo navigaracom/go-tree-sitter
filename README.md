@@ -1,5 +1,6 @@
 > **Navigara fork.** `master` is upstream `master` plus fixes that are not merged upstream yet:
-> `fix/free-read-chunks` (input chunks retained until the parse ends) and upstream PRs
+> `fix/free-read-chunks` (input chunks retained until the parse ends),
+> `feat/parse-buffer-with-options` (zero-copy parse that keeps options) and upstream PRs
 > #56, #57, #58, #62 and #45, merged as-is. The module path is unchanged; use it with a
 > `replace` directive. Drop this fork once upstream merges these.
 
